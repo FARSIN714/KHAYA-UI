@@ -1,0 +1,312 @@
+[
+ {
+  "w": 390,
+  "page": "landing",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#shop",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#product-p1",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#bag",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#wishlist",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#review",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#account",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#login",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#register",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#reset",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "shop#track",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#dashboard",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#products",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#productedit-p1",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#variations-p1",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#orders",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#crm",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#categories",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#collections",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#inventory",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#payments",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#customers",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#settings",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#shipping",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#returns",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#coupons",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#reviews",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#homepage",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#roles",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#audit",
+  "violations": []
+ },
+ {
+  "w": 390,
+  "page": "admin#reports",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "landing",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#shop",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#product-p1",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#bag",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#wishlist",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#review",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#account",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#login",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#register",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#reset",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "shop#track",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#dashboard",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#products",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#productedit-p1",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#variations-p1",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#orders",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#crm",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#categories",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#collections",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#inventory",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#payments",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#customers",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#settings",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#shipping",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#returns",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#coupons",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#reviews",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#homepage",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#roles",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#audit",
+  "violations": []
+ },
+ {
+  "w": 1440,
+  "page": "admin#reports",
+  "violations": []
+ }
+]

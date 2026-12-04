@@ -1,0 +1,8 @@
+/* Shared by Shop views. Views add their own files named view-*.css */
+.sh-crumbs{display:flex;flex-wrap:wrap;gap:.4rem;padding-block:1rem;font-size:.85rem;color:var(--kh-muted)}
+.sh-crumbs a{text-decoration:none}.sh-crumbs a:hover{text-decoration:underline;text-underline-offset:3px}
+.sh-crumbs span::before{content:"/";margin-right:.4rem}
+.sh-pagehead{padding-block:1.5rem 1rem}.sh-pagehead h1{font-size:clamp(2.4rem,6vw,4rem)}
+.sh-pagehead p{color:var(--kh-muted);max-width:52ch;margin:.5rem 0 0}
+body[data-route] .kh-bagbar{display:none}
+body[data-route=shop] .kh-bagbar.is-on,body[data-route=category] .kh-bagbar.is-on,body[data-route=product] .kh-bagbar.is-on{display:flex}

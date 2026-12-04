@@ -1,0 +1,55 @@
+<title>KHAYA Admin Preview</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;700&display=swap">
+<style>{{BOOTSTRAP_CSS}}</style>
+<style>{{KHAYA_CSS}}</style>
+<style>{{ADMIN_CSS}}</style>
+<div class="ad" id="ad">
+  <aside class="ad-side" id="adSide" aria-label="Admin navigation">
+    <div class="ad-side__logo"><img src="{{LOGO_IVORY}}" alt="KHAYA" width="102" height="34"></div>
+    <nav>
+      <a href="#dashboard" data-r="dashboard"><i class="fa-solid fa-chart-line"></i>Dashboard</a>
+      <h6>Catalogue</h6>
+      <a href="#products" data-r="products"><i class="fa-solid fa-shirt"></i>Products</a>
+      <a href="#categories"><i class="fa-solid fa-sitemap"></i>Categories</a>
+      <a href="#collections"><i class="fa-regular fa-folder-open"></i>Collections</a>
+      <a href="#inventory"><i class="fa-solid fa-boxes-stacked"></i>Inventory</a>
+      <h6>Sales</h6>
+      <a href="#crm" data-r="crm"><i class="fa-brands fa-whatsapp"></i>WhatsApp CRM<span class="n">4</span></a>
+      <a href="#orders" data-r="orders"><i class="fa-solid fa-receipt"></i>Orders</a>
+      <a href="#payments"><i class="fa-solid fa-indian-rupee-sign"></i>Payments</a>
+      <a href="#shipping"><i class="fa-solid fa-truck-fast"></i>Shipping</a>
+      <a href="#returns"><i class="fa-solid fa-rotate-left"></i>Returns</a>
+      <a href="#customers"><i class="fa-regular fa-user"></i>Customers</a>
+      <h6>Growth and content</h6>
+      <a href="#coupons"><i class="fa-solid fa-ticket"></i>Coupons</a>
+      <a href="#reviews"><i class="fa-regular fa-star"></i>Reviews</a>
+      <a href="#homepage"><i class="fa-regular fa-image"></i>Homepage</a>
+      <h6>System</h6>
+      <a href="#settings"><i class="fa-solid fa-gear"></i>Settings</a>
+      <a href="#roles"><i class="fa-solid fa-user-shield"></i>Roles</a>
+      <a href="#reports"><i class="fa-solid fa-file-lines"></i>Reports</a>
+      <a href="#audit"><i class="fa-solid fa-clock-rotate-left"></i>Audit logs</a>
+    </nav>
+    <div class="ad-side__foot">Design preview<br>Demonstration data</div>
+  </aside>
+  <div class="ad-main">
+    <div class="ad-demo"><b>Design preview</b> &middot; every name, number and amount is fictional. Nothing is saved.</div>
+    <header class="ad-top">
+      <button class="kh-iconbtn" id="adBurger" aria-label="Open navigation"><i class="fa-solid fa-bars-staggered"></i></button>
+      <span class="crumb" id="adCrumb"></span><span class="sp"></span>
+      <label class="ad-search"><i class="fa-solid fa-magnifying-glass"></i><input type="search" placeholder="Search orders, products, customers" aria-label="Search admin"></label>
+      <select class="ad-role" id="adRole" aria-label="Preview as role"><option>Admin</option><option>Sales agent</option><option>Catalogue manager</option><option>Fulfilment staff</option></select>
+      <button class="kh-iconbtn" id="adBell" aria-label="Notifications"><i class="fa-regular fa-bell"></i></button>
+      <span class="ad-av" aria-hidden="true">KA</span>
+    </header>
+    <main class="ad-content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div class="ad-scrim" id="adScrim"></div>
+<div class="kh-toasts" id="toasts" aria-live="polite" style="bottom:2rem"></div>
+<script src="{{SRC_JQUERY}}"></script><script src="{{SRC_BS}}"></script><script src="{{SRC_CHART}}"></script><script src="{{SRC_FA}}"></script>
+<script>document.body.classList.add('ad-body');</script>
+<script>{{ADMIN_JS}}</script>
+<script>jQuery(function(){ KHV.home='dashboard'; KHV.navMap={productedit:'products',variations:'products',order:'orders'}; KHV.start('dashboard'); });</script>

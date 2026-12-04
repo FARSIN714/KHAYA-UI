@@ -1,0 +1,3542 @@
+[
+ {
+  "group": "overflow",
+  "name": "320px landing",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "320px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 320 / client 320"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "320px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "320px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px landing",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "360px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 360 / client 360"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "360px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "360px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px landing",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "390px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 390 / client 390"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "390px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "390px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px landing",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "430px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 430 / client 430"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "430px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "430px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px landing",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "768px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 768 / client 768"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "768px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "768px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px landing",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "820px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 820 / client 820"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "820px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "820px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px landing",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1024px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 1024 / client 1024"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1024px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "1024px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px landing",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1440px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 1440 / client 1440"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1440px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "1440px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px landing",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px landing",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#shop",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#shop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#product-p1",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#product-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#bag",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#wishlist",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#wishlist",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#review",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#review",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#account",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#account",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#login",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#login",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#register",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#register",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#reset",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#reset",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px shop#track",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px shop#track",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#dashboard",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#dashboard",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#products",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#productedit-p1",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#productedit-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#variations-p1",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#variations-p1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#orders",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#orders",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#crm",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#crm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#categories",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#categories",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#collections",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#collections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#inventory",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#inventory",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#payments",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#payments",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#customers",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#customers",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#settings",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#shipping",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#shipping",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#returns",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#returns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#coupons",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#coupons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#reviews",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#reviews",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#homepage",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#roles",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#roles",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#audit",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#audit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "overflow",
+  "name": "1920px admin#reports",
+  "ok": true,
+  "detail": "scrollWidth 1920 / client 1920"
+ },
+ {
+  "group": "fixed-overlap",
+  "name": "1920px admin#reports",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "1920px page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "mobile drawer opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "drawer closes on Escape",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "full-screen search opens + types",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "filter sheet apply size",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "wishlist toggles aria-pressed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "quick view colour+size+qty+add to bag",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "bag shows item + WhatsApp review message",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-390",
+  "name": "overflow after interactions",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "390 functional page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "dashboard range filter changes content",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "product list opens editor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "product edit validation rejects empty name",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "product edit saves valid",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "variation matrix edit marks dirty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "variation save",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "order modal is accessible dialog",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "order detail: shipping blocked without AWB",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "order detail: add AWB then mark shipped",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "CRM invalid transition rejected (created -> converted)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "CRM drag created -> contacted accepted",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "functional-admin",
+  "name": "CRM keyboard move via menu",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "js-errors",
+  "name": "admin functional page errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "reduced-motion",
+  "name": "media query honoured; no infinite animations; headings visible",
+  "ok": true,
+  "detail": "{\"m\":true,\"anim\":0,\"hidden\":0}"
+ }
+]

@@ -1,0 +1,108 @@
+<footer class="kh-footer">
+  <div class="wrap">
+    <img src="{{LOGO_IVORY}}" alt="KHAYA" width="132" height="44">
+    <div class="kh-footer__grid">
+      <p style="max-width:34ch;margin:0">Ladies' western fashion, ordered on WhatsApp.</p>
+      <div><h4>Shop</h4><ul><li><a href="#shop">New in</a></li><li><a href="#category-dresses">Categories</a></li><li><a href="#shop">Collections</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#shop">How ordering works</a></li><li><a href="#account">My account</a></li><li><a href="#">Returns</a></li></ul></div>
+      <div><h4>Language</h4><ul><li><button class="js-lang" data-lang="en" style="background:none;border:0;color:inherit;padding:0;cursor:pointer;min-height:32px">English</button></li><li><button class="js-lang" data-lang="ml" style="background:none;border:0;color:inherit;padding:0;cursor:pointer;min-height:32px">മലയാളം</button></li></ul></div>
+    </div>
+    <small>&copy; 2026 KHAYA. Design preview with demonstration data.</small>
+  </div>
+</footer>
+
+<!-- mobile bottom nav + sticky bag bar -->
+<button class="kh-bagbar" id="bagBar" data-open="bagPanel"><span><b class="js-bar-n">0 items</b> &middot; <span class="js-bar-total">&#8377;0</span></span><span>View bag <i class="fa-solid fa-arrow-right"></i></span></button>
+<nav class="kh-bnav" aria-label="Quick navigation">
+  <a href="#shop" data-r="shop"><i class="fa-solid fa-house"></i>Shop</a>
+  <a href="#category-dresses" data-r="category"><i class="fa-solid fa-shirt"></i>Browse</a>
+  <a href="#shop"><i class="fa-regular fa-heart"></i>Wishlist<span class="kh-count js-wish-count" data-n="0">0</span></a>
+  <a href="#bag" data-r="bag"><i class="fa-solid fa-bag-shopping"></i>Bag<span class="kh-count js-bag-count" data-n="0">0</span></a>
+  <a class="wa" href="#review" data-r="review"><i class="fa-brands fa-whatsapp"></i>Order</a>
+</nav>
+
+<!-- overlays -->
+<div class="kh-scrim" id="scrim"></div>
+<aside class="kh-drawer kh-drawer--left" id="navPanel" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="kh-drawer__head"><img src="{{LOGO_BURG}}" alt="KHAYA" style="height:32px;width:auto"><button class="kh-iconbtn" data-close aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="kh-drawer__body">
+    <ul class="kh-navlist">
+      <li><a href="#shop"><span data-i18n="nav.new">New in</span></a></li>
+      <li><button aria-expanded="false" aria-controls="subShop"><span>Shop</span><i class="fa-solid fa-chevron-down"></i></button><div class="collapse" id="subShop"><div class="sub"><a href="#category-dresses">Dresses</a><a href="#category-tops">Tops &amp; shirts</a><a href="#category-coords">Co-ords</a><a href="#category-denim">Denim</a><a href="#category-trousers">Trousers &amp; skirts</a><a href="#category-outerwear">Outerwear</a></div></div></li>
+      <li><a href="#shop"><span data-i18n="nav.collections">Collections</span></a></li>
+      <li><a href="#shop"><span data-i18n="nav.lookbook">Lookbook</span></a></li>
+      <li><a href="#shop"><span>How ordering works</span></a></li>
+    </ul>
+    <div style="margin-top:1.5rem;display:flex;gap:.5rem"><button class="kh-chip js-lang" data-lang="en">English</button><button class="kh-chip js-lang" data-lang="ml">മലയാളം</button></div>
+  </div>
+</aside>
+
+<aside class="kh-drawer kh-drawer--adapt" id="bagPanel" role="dialog" aria-modal="true" aria-labelledby="bagT" aria-hidden="true">
+  <span class="kh-grab"></span>
+  <div class="kh-drawer__head"><h2 id="bagT"><span data-i18n="bag">Bag</span> <small id="bagN" style="font:400 .9rem var(--ff-ui);color:var(--kh-muted)"></small></h2><button class="kh-iconbtn" data-close aria-label="Close bag"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="kh-drawer__body" id="bagBody"></div>
+  <div class="kh-drawer__foot" id="bagFoot">
+    <div class="kh-sum"><span>Subtotal</span><b id="bagTotal"></b></div>
+    <p class="kh-fine">Delivery charges and payment details are confirmed with you on WhatsApp. Prices are re-checked when your enquiry is created.</p>
+    <button class="kh-btn kh-btn--wa kh-btn--block" id="toReview"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="cta.wa">Order on WhatsApp</span></button>
+  </div>
+</aside>
+
+<aside class="kh-drawer kh-drawer--adapt" id="quickPanel" role="dialog" aria-modal="true" aria-labelledby="quickT" aria-hidden="true">
+  <span class="kh-grab"></span>
+  <div class="kh-drawer__head"><h2 id="quickT">Add to bag</h2><button class="kh-iconbtn" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="kh-drawer__body" id="quickBody"></div>
+  <div class="kh-drawer__foot"><button class="kh-btn kh-btn--primary kh-btn--block" id="qAdd">Add to bag</button></div>
+</aside>
+
+<aside class="kh-drawer kh-drawer--adapt" id="filterPanel" role="dialog" aria-modal="true" aria-labelledby="filtT" aria-hidden="true">
+  <span class="kh-grab"></span>
+  <div class="kh-drawer__head"><h2 id="filtT">Sort &amp; filter</h2><button class="kh-iconbtn" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="kh-drawer__body">
+    <label class="kh-label" for="fSort">Sort by</label>
+    <select id="fSort" class="form-select"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+    <div class="kh-label"><span>Size (in stock)</span></div><div class="kh-sizes" id="fSizes"></div>
+    <label class="kh-label" for="fPrice">Price</label>
+    <select id="fPrice" class="form-select"><option value="any">Any price</option><option value="u2500">Under &#8377;2,500</option><option value="m">&#8377;2,500 to &#8377;4,500</option><option value="o4500">Over &#8377;4,500</option></select>
+  </div>
+  <div class="kh-drawer__foot" style="display:flex;gap:.6rem"><button class="kh-btn kh-btn--outline" id="fClear">Clear</button><button class="kh-btn kh-btn--primary" id="fApply" style="flex:1">Show styles</button></div>
+</aside>
+
+<div class="kh-search" id="searchPanel" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+  <div class="kh-search__bar"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Search dresses, blazers, denim" autocomplete="off" aria-label="Search products"><button class="kh-iconbtn" data-close aria-label="Close search"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="kh-search__body"><div class="wrap" id="searchBody" style="max-width:760px"></div></div>
+</div>
+
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="rvT" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title" id="rvT">Review your order</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body">
+      <div id="rvForm">
+        <div class="kh-sumbox mb-3"><ul id="rvList"></ul><div class="kh-sum mt-2 pt-2" style="border-top:1px solid var(--kh-line)"><span>Subtotal</span><b id="rvTotal"></b></div></div>
+        <div class="row g-3">
+          <div class="col-12"><label class="form-label" for="rvName">Your name</label><input id="rvName" class="form-control" autocomplete="name"><div class="invalid-feedback">Enter your name.</div></div>
+          <div class="col-12"><label class="form-label" for="rvPhone">WhatsApp number</label><div class="input-group"><span class="input-group-text">+91</span><input id="rvPhone" class="form-control" inputmode="numeric" maxlength="12" autocomplete="tel-national" placeholder="10-digit mobile number"><div class="invalid-feedback">Enter a 10-digit mobile number.</div></div></div>
+          <div class="col-12"><div class="form-label">How would you like to pay?</div>
+            <div class="kh-pay">
+              <label><input type="radio" name="pay" data-label="UPI" checked><span>UPI<small>We share our UPI ID on WhatsApp</small></span></label>
+              <label><input type="radio" name="pay" data-label="Bank transfer"><span>Bank transfer<small>Account details shared on WhatsApp</small></span></label>
+              <label><input type="radio" name="pay" data-label="Cash on Delivery"><span>Cash on Delivery<small>Availability depends on your pincode</small></span></label>
+            </div></div>
+          <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rvConsent"><label class="form-check-label" for="rvConsent" style="font-size:.9rem">I agree that KHAYA may contact me on WhatsApp about this enquiry.</label><div class="invalid-feedback">Please tick this to continue.</div></div></div>
+        </div>
+        <p class="kh-fine mt-3">Demo only: in the real build this step saves a validated enquiry in Supabase before WhatsApp opens. Nothing is sent from this preview.</p>
+      </div>
+      <div id="rvDone" class="kh-done" style="display:none">
+        <i class="fa-solid fa-circle-check" style="font-size:2rem;color:var(--kh-success)"></i>
+        <h3 style="font-size:1.9rem;margin-top:.4rem">Enquiry saved</h3><div class="ref" id="rvRef"></div>
+        <p style="color:var(--kh-muted)">Next, the real site opens WhatsApp with this message. Your order is confirmed only after our team replies and payment is verified.</p>
+        <div class="kh-msg" id="rvMsg"></div>
+        <div class="d-grid gap-2 mt-3"><button class="kh-btn kh-btn--wa" id="rvCopy"><i class="fa-regular fa-copy"></i> Copy message</button><button class="kh-btn kh-btn--outline" id="rvReset">Clear demo bag</button></div>
+      </div>
+    </div>
+    <div class="modal-footer" style="border-top:1px solid var(--kh-line)"><button class="kh-btn kh-btn--wa kh-btn--block" id="rvSubmit"><i class="fa-brands fa-whatsapp"></i> Save enquiry &amp; open WhatsApp</button></div>
+  </div></div>
+</div>
+
+<div class="kh-toasts" id="toasts" aria-live="polite"></div>
+

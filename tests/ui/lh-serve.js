@@ -1,0 +1,5 @@
+// Tiny static server for Lighthouse: serves previews/_test-*.html and rewrites file:// node_modules URLs to /nm/
+const http=require('http'),fs=require('fs'),path=require('path');const R=path.resolve(__dirname,'../../previews'),NM=path.resolve(__dirname,'../../build/node_modules');
+const mime={'.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.html':'text/html'};
+http.createServer((q,s)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.startsWith('/nm/')){const f=path.join(NM,u.slice(4));return fs.existsSync(f)?(s.writeHead(200,{'content-type':mime[path.extname(f)]||'application/octet-stream'}),fs.createReadStream(f).pipe(s)):(s.writeHead(404),s.end());}
+const f=path.join(R,u==='/'?'_test-landing.html':u);if(!fs.existsSync(f)){s.writeHead(404);return s.end();}let b=fs.readFileSync(f);if(f.endsWith('.html'))b=Buffer.from(b.toString().split('file://'+NM).join('/nm'));s.writeHead(200,{'content-type':mime[path.extname(f)]||'application/octet-stream'});s.end(b);}).listen(8099);

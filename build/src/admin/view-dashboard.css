@@ -1,0 +1,27 @@
+.db-seg{display:inline-flex;border:1px solid var(--kh-burgundy);border-radius:var(--r1);overflow:hidden}
+.db-seg button{min-height:40px;padding:0 .9rem;border:0;background:transparent;color:var(--kh-burgundy);font:500 .86rem var(--ff-ui);cursor:pointer}
+.db-seg button+button{border-left:1px solid var(--kh-burgundy)}
+.db-seg button[aria-pressed=true]{background:var(--kh-burgundy);color:var(--kh-ivory)}
+.db-nd{color:var(--kh-muted);font-weight:400!important}
+.ad-kpi small i{margin-right:.2rem}
+.db-demo{font-size:.82rem;color:var(--kh-muted);margin:0 0 1rem}
+.db-sub{font-size:.8rem;color:var(--kh-muted);margin-top:.1rem}
+.db-sum{margin:.75rem 0 0;font-size:.84rem;color:var(--kh-muted)}
+.db-chart .ad-card__h .kh-btn{min-height:38px;padding:0 .8rem;font-size:.82rem}
+.db-h{font:500 1.6rem var(--ff-display);margin:1.5rem 0 .75rem}
+.db-att{grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))}
+.db-ic{margin-right:.5rem;font-size:.95rem;color:var(--kh-burgundy)}
+.db-n{display:inline-block;margin-left:.3rem;font:700 .72rem var(--ff-ui);background:var(--kh-blush);color:var(--kh-wine);padding:.15rem .5rem;border-radius:9px;vertical-align:middle}
+.db-list{list-style:none;margin:0;padding:0}
+.db-list li+li{border-top:1px solid #F0E9E1}
+.db-list a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:56px;padding:.55rem 1.1rem;text-decoration:none;color:inherit;transition:background var(--d1)}
+.db-list a:hover{background:#FBF8F4}
+.db-li__m{min-width:0;display:flex;flex-direction:column}.db-li__m b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.db-li__m small,.db-li__r small{color:var(--kh-muted);font-size:.78rem}
+.db-li__r{text-align:right;display:flex;flex-direction:column;flex:none;font-variant-numeric:tabular-nums}
+.db-row{margin-bottom:1rem}
+/* defensive fixes for icon alignment (Font Awesome swaps <i> for <svg>) */
+.ad-side a>svg{width:18px;flex:none;text-align:center}
+.ad-search>svg{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--kh-muted);width:14px;height:14px;pointer-events:none}
+.ad-card__h .kh-link{white-space:nowrap}
+.ad-card__h h2{min-width:0}

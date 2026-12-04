@@ -1,0 +1,7 @@
+.od-thumbs{display:flex}.od-thumbs span{width:30px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;border:1px solid #fff;margin-left:-8px;background:var(--kh-blush)}.od-thumbs span:first-child{margin-left:0}
+.od-thumbs em{font:normal 700 .72rem/1 var(--ff-ui);margin-left:.4rem;align-self:center;color:var(--kh-muted)}
+.od-id{font-weight:700;color:var(--kh-burgundy);text-decoration:none}.od-id:hover{text-decoration:underline}
+.od-pager{display:flex;gap:.3rem}.od-pager button{min-width:36px;height:36px;border:1px solid var(--kh-line-strong);background:#fff;border-radius:2px;cursor:pointer}
+.od-pager button[aria-current=true]{background:var(--kh-burgundy);color:var(--kh-ivory);border-color:var(--kh-burgundy)}
+.od-pager button:disabled{opacity:.4;cursor:not-allowed}
+.od-sub{display:block;color:var(--kh-muted);font-size:.78rem}

@@ -1,0 +1,25 @@
+/* wishlist */
+.wl{padding-bottom:3.5rem}
+.wl-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem}
+.wl-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.wl-tools .form-select{width:auto;min-width:190px;min-height:48px}
+.wl-share{border:1px solid var(--kh-line);background:#fff;padding:1rem;margin-bottom:1.75rem;border-radius:var(--r1)}
+.wl-share textarea{font-size:.92rem;resize:vertical;background:var(--kh-ivory)}
+.wl-share__row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:.75rem}
+.wl-grid{margin-top:.5rem}
+.wl-x{position:absolute;right:.4rem;top:.4rem;z-index:3;width:44px;height:44px;display:grid;place-items:center;border:0;background:transparent;color:var(--kh-charcoal);cursor:pointer}
+.wl-x::before{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:rgba(250,247,242,.94);z-index:-1;transition:background var(--d2)}
+.wl-x:hover::before{background:var(--kh-blush)}
+.wl-stock{display:flex;align-items:center;gap:.4rem;margin-top:.45rem;font-size:.82rem;color:var(--kh-warning-text)}
+.wl-stock.is-in{color:var(--kh-success)}.wl-stock.is-out{color:var(--kh-danger);font-weight:500}
+.wl-move{width:100%;margin-top:.8rem;min-height:46px}
+.wl-pick{margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--kh-line);animation:lineIn var(--d3) var(--ease-drape)}
+.wl-pick .kh-size{min-width:44px;min-height:44px}
+.wl-pick__row{display:flex;gap:.5rem}.wl-pick__row .kh-btn{flex:1;padding:0 .8rem;min-height:46px}
+.wl-empty{text-align:center;padding:3rem 1rem 3.5rem;max-width:520px;margin-inline:auto}
+.wl-empty__hook{color:var(--kh-burgundy);margin-bottom:1rem}
+.wl-empty h2{font-size:2.4rem;margin-bottom:.5rem}.wl-empty p{color:var(--kh-muted);margin:0 0 1.5rem}
+.wl-sug{font-size:1.9rem;margin:1rem 0 1.25rem}
+.kh-toast{pointer-events:auto}
+.kh-toast .wl-undo{margin-left:auto;background:none;border:0;color:#fff;font:700 .88rem var(--ff-ui);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:40px;padding:0 .4rem}
+@media(max-width:575.98px){.wl-tools{width:100%}.wl-tools .form-select{flex:1}.wl-tools .kh-btn{flex:1}}
